@@ -1,0 +1,23 @@
+[
+  {
+    "nombre": "Benito",
+    "edad": "2 años",
+    "tipo": "perro",
+    "color": "blanco",
+    "enfermedad": "otitis"
+  },
+  {
+    "nombre": "Luna",
+    "edad": "3 años",
+    "tipo": "gato",
+    "color": "gris",
+    "enfermedad": "conjuntivitis"
+  },
+  {
+    "nombre": "Max",
+    "edad": "5 meses",
+    "tipo": "conejo",
+    "color": "café",
+    "enfermedad": "infección en la oreja"
+  }
+]
